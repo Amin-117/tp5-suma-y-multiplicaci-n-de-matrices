@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de Matrices</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Calculadora de Matrices</h1>
+    
+    <div class="config">
+        <div>
+            <h3>Matriz A</h3>
+            <input type="number" id="rowsA" placeholder="Filas" min="1">
+            <input type="number" id="colsA" placeholder="Columnas" min="1">
+        </div>
+        <div>
+            <h3>Matriz B</h3>
+            <input type="number" id="rowsB" placeholder="Filas" min="1">
+            <input type="number" id="colsB" placeholder="Columnas" min="1">
+        </div>
+        <button onclick="generateMatrices()">Generar Tablas</button>
+    </div>
+
+    <div class="matrices-container">
+        <div id="containerA"></div>
+        <div id="containerB"></div>
+    </div>
+
+    <div class="actions">
+        <select id="operation">
+            <option value="sum">Suma</option>
+            <option value="multiply">Multiplicación</option>
+        </select>
+        <button onclick="calculate('node')">Calcular (Node.js)</button>
+        <button onclick="calculate('python')">Calcular (Python)</button>
+    </div>
+
+    <div id="result"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
